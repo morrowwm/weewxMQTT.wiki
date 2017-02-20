@@ -4,7 +4,7 @@ The driver expects to get an MQTT message of the following format:
 
 that is, repeated "keyword:value,:" sections.
 
-It translated each keyword value pair in to the internal names for observed data, using mapping configuration in the weewx.conf file.
+Each keyword:value pair is translated into the weewx internal names for observed data, using mapping configuration in the weewx.conf file.
 
 Here is an example wxMesh section from weewx.conf
 > ##############################################################################
