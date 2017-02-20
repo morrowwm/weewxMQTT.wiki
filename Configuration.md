@@ -13,9 +13,9 @@ Here is an example wxMesh section from weewx.conf
 >     
 >     # MQTT specifics
 >     host = localhost           # MQTT broker hostname
->     client = sealweewx
->     username = surveyWX
->     password = surveyWXph0ningHome!
+>     client = clientname <-- change to suit your setup
+>     username = username <-- change to suit your setup
+>     password = password <-- change to suit your setup
 >     topic = weather          # topic is all weather (indoor and outdoor, e.g.)
 
 >     poll_interval = 1
