@@ -1,6 +1,6 @@
 Welcome to the weewxMQTT wiki! 
 
-Below is sample weewx.conf Configuration. Just add the settings for the wxMesh driver. The current software requires your MQTT publisher to supply a key:value pair which supplies dateTime. The key:value pair is currently used to trigger replacement of the timestamp with time from the server running weewx.
+Below is sample weewx.conf Configuration. Just add the settings for the wxMesh driver. The current software requires your MQTT publisher to supply a key:value pair which maps to the weewx datum dateTime. The key:value pair is currently used to trigger replacement of the timestamp with time from the server running weewx.
 ----
   [wxMesh]
     driver = user.wxMesh
