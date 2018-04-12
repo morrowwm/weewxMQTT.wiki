@@ -1,4 +1,6 @@
-Welcome to the weewxMQTT wiki! Below is sample weewx.conf Configuration. Just add the settings for the wxMesh driver.
+Welcome to the weewxMQTT wiki! 
+
+Below is sample weewx.conf Configuration. Just add the settings for the wxMesh driver.
 ----
     [wxMesh]
         driver = user.wxMesh
